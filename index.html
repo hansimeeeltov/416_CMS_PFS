@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="4.16 민주시민교육원 CMS 프로젝트 개발자 포트폴리오">
+  <meta name="theme-color" content="#0f172a">
+  <title>GOE416 CMS | Developer Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+<body>
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="맨 위로 이동">
+      <span class="brand-mark">416</span>
+      <span>
+        <strong>GOE416 CMS</strong>
+        <small>Developer Portfolio</small>
+      </span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" data-nav-toggle>
+      <span class="sr-only">메뉴 열기</span>
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <nav id="site-nav" class="site-nav" data-nav>
+      <a href="#overview">Overview</a>
+      <a href="#features">Features</a>
+      <a href="#architecture">Architecture</a>
+      <a href="#impact">Impact</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-copy">
+        <p class="eyebrow">Java Spring MVC · eGovFrame · MSSQL · Kiosk CMS</p>
+        <h1>공공 전시 키오스크 운영을 위한 콘텐츠 관리 시스템</h1>
+        <p class="hero-description">
+          4.16 민주시민교육원 CMS는 관리자, 콘텐츠, 키오스크 장치, 통계, JSON/XML 연동 API를 하나의 운영 흐름으로 묶은
+          Java 기반 웹 관리 시스템입니다.
+        </p>
+        <div class="hero-actions">
+          <a class="button primary" href="#features">주요 기능 보기</a>
+          <a class="button secondary" href="#architecture">구조 살펴보기</a>
+        </div>
+      </div>
+      <div class="hero-panel" aria-label="프로젝트 핵심 지표">
+        <div class="panel-grid">
+          <article>
+            <strong>52+</strong>
+            <span>Spring MVC Controllers</span>
+          </article>
+          <article>
+            <strong>50+</strong>
+            <span>MyBatis Mappers</span>
+          </article>
+          <article>
+            <strong>Java 11</strong>
+            <span>Tomcat 9 Runtime</span>
+          </article>
+          <article>
+            <strong>CMS</strong>
+            <span>Content & Device Ops</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="overview" class="section split">
+      <div>
+        <p class="section-kicker">Project Overview</p>
+        <h2>운영자가 콘텐츠를 등록하면 키오스크가 최신 데이터를 안정적으로 가져가는 구조</h2>
+      </div>
+      <div class="rich-text">
+        <p>
+          이 프로젝트는 전시/교육 공간에서 사용하는 키오스크 콘텐츠를 CMS에서 관리하고, 키오스크 클라이언트가 XML 및 JSON API로
+          필요한 데이터를 수신하도록 설계되었습니다.
+        </p>
+        <p>
+          학생 정보, 약전 이미지, TTS 음성, 졸업앨범, 지도/시설, 프로그램, 운영 시간, 다국어 정적 데이터, 사용 통계를 관리하는
+          백오피스 기능을 제공합니다.
+        </p>
+      </div>
+    </section>
+
+    <section class="section cards-section">
+      <p class="section-kicker">Tech Stack</p>
+      <h2>레거시 친화적인 공공 SI 스택 위에서 기능을 확장</h2>
+      <div class="stack-list" aria-label="기술 스택">
+        <span>Java 11</span>
+        <span>Spring MVC</span>
+        <span>eGovFrame 4.0</span>
+        <span>JSP / JSTL</span>
+        <span>MyBatis</span>
+        <span>MSSQL</span>
+        <span>Tomcat 9</span>
+        <span>Maven</span>
+        <span>Jackson / Gson</span>
+        <span>Apache POI</span>
+      </div>
+    </section>
+
+    <section id="features" class="section cards-section">
+      <p class="section-kicker">Core Features</p>
+      <h2>운영 업무를 기준으로 나눈 핵심 기능</h2>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <span class="card-number">01</span>
+          <h3>콘텐츠 관리</h3>
+          <p>학생, 약전, TTS, 졸업앨범, 지도, 편의 시설 데이터를 등록/수정/정렬하고 키오스크 노출 데이터를 관리합니다.</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">02</span>
+          <h3>키오스크 운영</h3>
+          <p>키오스크 장치, 프로그램, 방향/층 정보, 콘텐츠 다운로드 기준 데이터를 관리해 현장 장비 운영을 지원합니다.</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">03</span>
+          <h3>JSON/XML API</h3>
+          <p>인트로, 행사, 주차, 청사 안내, 학생 데이터 등 키오스크 클라이언트가 소비하는 데이터를 API 형태로 제공합니다.</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">04</span>
+          <h3>통계와 엑셀</h3>
+          <p>메뉴 터치, 노출, 키워드 사용량 등 운영 지표를 집계하고 Apache POI 기반 엑셀 다운로드를 제공합니다.</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">05</span>
+          <h3>권한과 로그</h3>
+          <p>관리자, 역할, 사용 로그를 통해 백오피스 접근 제어와 운영 이력을 추적할 수 있도록 구성했습니다.</p>
+        </article>
+        <article class="feature-card">
+          <span class="card-number">06</span>
+          <h3>데이터 마이그레이션</h3>
+          <p>학생 키워드 카테고리처럼 운영 중 확장되는 스키마를 트랜잭션 SQL로 안전하게 반영할 수 있게 작성했습니다.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="architecture" class="section architecture">
+      <div class="architecture-copy">
+        <p class="section-kicker">Architecture</p>
+        <h2>MVC 계층과 Mapper 중심의 명확한 데이터 흐름</h2>
+        <p>
+          Controller가 화면과 API 요청을 받고, Service가 업무 로직을 처리하며, DAO와 MyBatis Mapper가 MSSQL 데이터 접근을 담당합니다.
+          JSP 화면은 관리자 백오피스를 구성하고, 키오스크 클라이언트는 JSON/XML 엔드포인트를 통해 데이터를 가져갑니다.
+        </p>
+      </div>
+      <div class="flow" aria-label="시스템 아키텍처 흐름">
+        <div class="flow-item">Admin JSP</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+        <div class="flow-item">Spring Controller</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+        <div class="flow-item">Service / DAO</div>
+        <div class="flow-arrow" aria-hidden="true"></div>
+        <div class="flow-item">MyBatis + MSSQL</div>
+        <div class="flow-branch">
+          <div class="flow-item accent">JSON / XML API</div>
+          <div class="flow-item accent">Kiosk Client</div>
+        </div>
+      </div>
+    </section>
+
+    <section id="impact" class="section timeline-section">
+      <p class="section-kicker">Engineering Highlights</p>
+      <h2>포트폴리오에서 강조할 수 있는 개발 포인트</h2>
+      <div class="timeline">
+        <article>
+          <span>01</span>
+          <div>
+            <h3>운영 데이터 모델링</h3>
+            <p>콘텐츠, 장치, 통계, 관리자 권한을 업무 단위로 분리하고 Mapper 기반 CRUD 흐름을 유지했습니다.</p>
+          </div>
+        </article>
+        <article>
+          <span>02</span>
+          <div>
+            <h3>키오스크 연동 최적화</h3>
+            <p>클라이언트가 바로 사용할 수 있도록 파일 경로, 다국어 필드, 버전 정보를 API 응답에서 조합합니다.</p>
+          </div>
+        </article>
+        <article>
+          <span>03</span>
+          <div>
+            <h3>운영자 경험 개선</h3>
+            <p>정렬, 검색, 엑셀 다운로드, 파일 업로드, 메뉴별 접근 제어를 통해 반복 운영 업무를 줄였습니다.</p>
+          </div>
+        </article>
+        <article>
+          <span>04</span>
+          <div>
+            <h3>기존 시스템 확장</h3>
+            <p>전자정부프레임워크 기반 구조를 유지하면서 신규 메뉴와 API, DB 스키마를 추가하는 방식으로 리스크를 낮췄습니다.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section result-band">
+      <div>
+        <p class="section-kicker">Result</p>
+        <h2>현장 키오스크와 관리자 사이의 데이터 운영 허브</h2>
+      </div>
+      <p>
+        CMS에서 생성한 콘텐츠가 키오스크 화면, 지도, 음성, 통계로 이어지도록 연결해 운영자가 하나의 시스템에서 유지보수할 수 있는
+        기반을 만들었습니다.
+      </p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div>
+        <p class="section-kicker">Contact</p>
+        <h2>프로젝트를 설명하는 포트폴리오 페이지</h2>
+        <p>아래 정보는 배포 전에 본인 정보로 교체해 사용하세요.</p>
+      </div>
+      <div class="contact-card">
+        <a href="mailto:your.email@example.com">your.email@example.com</a>
+        <a href="https://github.com/your-github" target="_blank" rel="noreferrer">github.com/your-github</a>
+        <a href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noreferrer">linkedin.com/in/your-profile</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>GOE416 CMS Developer Portfolio</p>
+    <a href="#top">Back to top</a>
+  </footer>
+
+  <script src="./assets/js/main.js"></script>
+</body>
+</html>
